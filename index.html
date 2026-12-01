@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Özge Kaplan Pilates · Pendik, İstanbul</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="description" data-k="google_aciklama" content="İstanbul Pendik Kavakpınar'da kadınlara özel reformer ve mat pilates, fitness, zumba ve crunch dersleri. Ücretsiz deneme dersi için WhatsApp'tan yazın.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, confident, premium — a women-only neighbourhood studio
+   IDEA: the studio's own gold-on-cream shop window, carried onto the web
+   PICTURE: real photos of the studio — reformers, orange balls, the tiger logo
+   COLOUR and TYPE: cream/white ground, espresso band, gold lines, one orange accent; Cinzel logo, Cormorant titles, Figtree text
+   LAYOUT: full-width bands, photo hero framed in gold, photo gallery strip, stacked on phones */
+:root{color-scheme:light dark;
+--bg:light-dark(#faf6ef,#16110c);--card:light-dark(#ffffff,#211a13);--ink:light-dark(#2a2118,#f5ede2);
+--soft:light-dark(#6b5a47,#cdbba4);--beige:light-dark(#f2e8d8,#2b2219);--line:light-dark(#e7dac4,#3b3023);
+--gold:light-dark(#9a7228,#d9b56a);--goldA:#c9a253;--goldB:#8a6420;--goldC:#e3c47e;
+--esp:light-dark(#241a11,#0f0b07);--espInk:#f5ede2;--espSoft:#d9c7ae;
+--accent:#e8661c;--red:light-dark(#d32f2f,#ff5a52);--accentInk:#fff;--wa:#1f9d55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,5.6vw,60px)}h2{font-size:clamp(34px,4vw,48px)}h3{font-size:24px;font-weight:600}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(44px,6vw,92px) max(5vw,18px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft);max-width:60ch}
+.goldtxt{background:linear-gradient(100deg,var(--goldB),var(--goldA) 35%,var(--goldC) 55%,var(--goldB));-webkit-background-clip:text;background-clip:text;color:transparent}
+.rule{display:flex;align-items:center;gap:12px;color:var(--gold);margin-bottom:14px}
+.rule::before,.rule::after{content:"";height:1px;width:42px;background:currentColor}
+.rule svg{width:14px;height:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700;white-space:nowrap}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-a{background:var(--accent);color:var(--accentInk);box-shadow:0 6px 18px rgba(232,102,28,.28)}.btn-a:hover{filter:brightness(1.07)}
+.btn-o{border:1.5px solid var(--gold);background:transparent;color:var(--ink)}
+.btn-o:hover{background:color-mix(in srgb,var(--goldA) 14%,transparent)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;padding:10px max(5vw,18px);max-width:1340px;margin:0 auto}
+.logo{text-decoration:none;line-height:1.05;display:flex;align-items:center;gap:10px}
+.logo img{width:48px;height:48px;border-radius:50%;flex:none;box-shadow:0 0 0 2px var(--goldA),0 4px 12px -4px rgba(70,45,10,.5)}
+.logo span{text-align:center;white-space:nowrap}
+@media(max-width:440px){.logo{gap:8px}.logo img{width:40px;height:40px}.logo b{font-size:16px}.logo small{font-size:9px;letter-spacing:.16em}.nav{gap:8px}.nav .btn{padding:0 13px;font-size:14px}}@media(max-width:400px){.nav .btn{display:none}.nav{min-height:60px}}
+.logo b{display:block;font-family:Cinzel,serif;font-size:21px;font-weight:700;letter-spacing:.04em}
+.logo small{display:block;font-size:11.5px;font-weight:600;letter-spacing:.22em;color:var(--soft)}
+.links{display:flex;gap:22px;margin-left:auto}.links a{text-decoration:none;font-weight:600;color:var(--soft)}.links a:hover{color:var(--gold)}
+.nav .btn{min-height:44px;padding:0 18px}
+@media(max-width:900px){.links{display:none}.nav .btn{margin-left:auto}}
+/* hero */
+.heroband{padding-top:clamp(14px,2.4vw,32px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:end;margin-top:clamp(24px,3.5vw,44px)}
+/* news-style slider */
+.slider{position:relative;aspect-ratio:16/8;border-radius:26px;overflow:hidden;background:#1d150e;box-shadow:0 0 0 1.5px var(--goldA),0 26px 50px -24px rgba(70,45,10,.55)}
+.slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.1s ease;pointer-events:none}
+.slide.on{opacity:1;pointer-events:auto}
+.slide img,.slide video{width:100%;height:100%;object-fit:cover;display:block}
+.slide figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px clamp(18px,3vw,34px) clamp(48px,5vw,60px);background:linear-gradient(transparent,rgba(20,13,6,.82));color:#fff}
+.slide figcaption b{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(24px,3.2vw,38px);line-height:1.05}
+.slide figcaption span{font-size:15px;color:#f0dfc4}
+.sl-ctl{position:absolute;left:clamp(18px,3vw,34px);right:clamp(18px,3vw,34px);bottom:16px;display:flex;align-items:center;gap:8px;z-index:2}
+.dot{width:44px;height:28px;border:0;background:none;padding:0;cursor:pointer;display:grid;align-items:center}
+.dot i{display:block;height:4px;border-radius:2px;background:rgba(255,255,255,.4);overflow:hidden}
+.dot i::after{content:"";display:block;height:100%;width:0;background:var(--goldC)}
+.dot.on i::after{width:100%}
+.slider.run .dot.on i::after{width:0;animation:fill var(--t) linear forwards}
+@keyframes fill{to{width:100%}}
+.sl-ctl .sp{flex:1}
+.nb{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(20,13,6,.35);color:#fff;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(4px)}
+.nb svg{width:18px;height:18px}
+@media(prefers-reduced-motion:no-preference){.slide.on img{animation:kb 5.5s ease-out both}@keyframes kb{from{transform:scale(1.07)}to{transform:scale(1)}}}
+@media(max-width:700px){.slider{aspect-ratio:4/3;border-radius:20px}.slide figcaption{padding-bottom:68px}.slide figcaption span{display:none}.dot{width:30px}}
+.tag{display:inline-block;background:var(--beige);color:var(--ink);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;margin-bottom:18px;border:1px solid var(--line)}
+.hero h1{margin-bottom:18px}.hero .lead{margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;color:var(--soft);font-weight:600;font-size:15px}
+.facts span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:middle}
+.hero h1{margin-bottom:0}.hero .lead{margin-bottom:22px}
+@media(max-width:780px){.hero{grid-template-columns:1fr;align-items:start;gap:14px}}
+/* classes */
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.cls{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s}
+.cls:hover{border-color:var(--goldA)}
+.cls svg{width:48px;height:48px}.cls p{color:var(--soft)}
+.cls .lvl{margin-top:auto;padding-top:8px;font-size:14px;font-weight:700;color:var(--accent)}
+/* gallery */
+.gal{background:var(--beige)}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.strip figure{flex:none;width:min(78vw,380px);margin:0;scroll-snap-align:start;position:relative;border-radius:22px;overflow:hidden;box-shadow:0 0 0 1.5px var(--goldA),0 18px 36px -22px rgba(70,45,10,.6)}
+.strip figure.w{width:min(88vw,620px)}
+.strip img,.strip video{display:block;width:100%;height:clamp(300px,44vw,480px);object-fit:cover;transition:transform .8s ease}
+.strip figure:hover :is(img,video){transform:scale(1.04)}
+.strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 22px 22px;background:linear-gradient(transparent,rgba(18,11,4,.88));text-align:center}
+.strip figcaption em{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(26px,2.6vw,32px);line-height:1.05;background:linear-gradient(100deg,#c9a253,#f3dc9a 45%,#c9a253 70%,#e8cd86);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.strip figcaption em::before{content:"";display:block;width:70px;height:12px;margin:0 auto 8px;background:linear-gradient(90deg,transparent,#d9b56a 30%,#d9b56a 70%,transparent) center/100% 1px no-repeat;mask:none}
+.strip figcaption small{display:block;margin-top:6px;font-family:Cinzel,serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:#e9d7b5}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--gold);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.arrows svg{width:20px;height:20px}
+/* why */
+.why{background:var(--esp);color:var(--espInk)}
+.why .lead{color:var(--espSoft)}
+.whyg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:30px;margin-top:40px}
+.whyg div{border-top:1px solid var(--goldA);padding-top:16px}.whyg h3{margin-bottom:8px;color:var(--goldC)}.whyg p{color:var(--espSoft)}
+.why .rule{color:var(--goldA)}
+/* schedule */
+.flex{background:var(--card);border:1px solid var(--line);border-top:2px solid var(--goldA);border-radius:22px;padding:clamp(20px,3vw,32px)}
+.flex-lead{font-size:18px;color:var(--ink);font-weight:600;max-width:60ch}
+.flex-days{list-style:none;margin:18px 0 22px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px}
+.flex-days li{border:1px solid var(--line);border-radius:14px;padding:12px 16px;background:var(--bg)}
+.flex-days b{display:block;font-size:15px}.flex-days span{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:23px;color:var(--gold);white-space:nowrap}
+.flex-days li.off span{color:var(--soft);font-size:18px}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.types button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--goldA);background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.types button[aria-selected=true]{background:var(--esp);color:var(--goldC);border-color:var(--esp)}
+:root[data-theme=dark] .types button[aria-selected=true]{background:var(--goldA);color:#1a120a}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px;scroll-snap-type:x mandatory}
+.days button{flex:none;scroll-snap-align:start;min-height:52px;padding:4px 18px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;line-height:1.2;text-align:left}
+.days button small{display:block;font-size:12.5px;font-weight:600;color:var(--soft)}
+.days button[aria-selected=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.days button[aria-selected=true] small{color:#ffe6d6}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft);margin-bottom:14px;font-weight:600}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.slots{list-style:none;margin:0;padding:0;display:grid;gap:0 44px}
+@media(min-width:900px){.slots{grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(6,auto)}}
+.slots li{display:grid;grid-template-columns:8.6em minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.slots time{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:25px;white-space:nowrap;color:var(--gold)}
+.slots b{display:block;font-size:17px}.slots small{font-size:13.5px;font-weight:700}
+.slots small::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px;background:currentColor}
+.st-bos small{color:var(--wa)}.st-az small{color:var(--accent)}.st-dolu small{display:none}
+.st-dolu time,.st-dolu b{opacity:.5}.st-dolu b{text-decoration:line-through;text-decoration-thickness:1px}
+.slots .pill{font-size:13px;font-weight:700;min-height:40px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;border:1px solid var(--gold);text-decoration:none;white-space:nowrap}
+.slots .pill:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.slots .full{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:0 6px 0 14px;color:var(--red);white-space:nowrap}
+.slots .full i{width:22px;height:22px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 22%,transparent)}
+.note{font-size:14px;color:var(--soft);margin-top:16px}
+@media(max-width:560px){.slots li{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}.slots li>time,.slots li>div{grid-column:1}.slots li>:last-child{grid-column:2;grid-row:1/3}.slots time{font-size:21px}.slots b{display:inline;font-size:16px;margin-right:8px}}
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.pk div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.pk div.hot{border:1.5px solid var(--goldA);box-shadow:0 18px 40px -24px rgba(138,100,32,.6)}
+.pk .star{align-self:flex-start;font-size:12.5px;font-weight:700;color:#fff;background:linear-gradient(100deg,var(--goldB),var(--goldA));padding:4px 12px;border-radius:999px}
+.pk ul{margin:0;padding-left:20px;color:var(--soft)}.pk .btn{margin-top:auto;align-self:flex-start}
+/* trial form */
+.trial{background:var(--beige)}
+.tgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.tgrid img,.tgrid video,.cwrap>img,.cwrap>video{display:block;width:100%;aspect-ratio:16/10;height:auto;object-fit:cover;border-radius:22px;box-shadow:0 0 0 1.5px var(--goldA),0 18px 36px -22px rgba(70,45,10,.6)}
+.tgrid img,.tgrid video{margin-top:26px;object-position:50% 46%}
+form{background:var(--card);border-radius:24px;padding:clamp(20px,3vw,32px);display:grid;gap:16px;border:1px solid var(--line)}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,select{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+form .btn{background:var(--wa);color:#fff}
+.ok{font-size:14px;color:var(--soft)}
+@media(max-width:780px){.tgrid{grid-template-columns:1fr}.tgrid img{margin-top:20px}}
+/* contact */
+.cwrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.cwrap>img,.cwrap>video{object-position:50% 45%}
+.cgrid{display:grid;gap:24px}
+.cgrid h3{margin-bottom:6px}.cgrid p{color:var(--soft)}.cgrid a{font-weight:700;color:var(--gold)}
+@media(max-width:780px){.cwrap{grid-template-columns:1fr}}
+.z-bej{background:var(--beige)}.z-koyu{background:var(--esp);color:var(--espInk)}.z-koyu .lead,.z-koyu p{color:var(--espSoft)}.z-koyu .rule{color:var(--goldA)}.z-koyu h3{color:var(--goldC)}
+.ytext{max-width:820px;text-align:center}.ytext .rule{justify-content:center}.ytext .lead{margin-inline:auto}.ytext .cta{justify-content:center}
+.ysplit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.ymedia :is(img,video){display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:22px;box-shadow:0 0 0 1.5px var(--goldA),0 18px 36px -22px rgba(70,45,10,.6)}
+@media(max-width:780px){.ysplit{grid-template-columns:1fr}}
+.ycards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:30px}
+.ycard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;border-top:2px solid var(--goldA)}.ycard h3{margin-bottom:8px}.ycard p{color:var(--soft)}
+.z-koyu .ycard p{color:var(--espSoft)}
+.z-koyu .ycard{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12)}
+footer{background:var(--esp);color:var(--espSoft);padding:30px max(5vw,18px);font-size:14px;border-top:2px solid var(--goldA)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer .logo b{font-size:18px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.fab svg{width:32px;height:32px}
+@media(prefers-reduced-motion:no-preference){.photo img{animation:in 1.1s ease-out both}@keyframes in{from{opacity:0;transform:scale(1.03)}}}
+</style>
+</head>
+<body>
+<header><nav class="nav" aria-label="Ana menü">
+  <a class="logo" href="#top"><img src="logo.png" width="48" height="48" alt=""><span><b class="goldtxt">ÖZGE KAPLAN</b><small>PİLATES STÜDYOSU</small></span></a>
+  <div class="links" id="menu"><a href="#dersler" data-k="menu_dersler">Dersler</a><a href="#studyo" data-k="menu_studyo">Stüdyo</a><a href="#program" data-k="menu_program">Program</a><a href="#paketler" data-k="menu_paketler">Paketler</a><a href="#iletisim" data-k="menu_iletisim">İletişim</a></div>
+  <a class="btn btn-a wa" href="https://wa.me/905542121111" data-k="menu_buton">Deneme dersi</a>
+</nav></header>
+
+<main id="top">
+<section class="band heroband" id="giris"><div class="wrap">
+  <div class="slider" id="slider" style="--t:5s" aria-roledescription="slayt gösterisi" aria-label="Stüdyodan kareler">
+    <figure class="slide on"><img src="studyo-genis.jpg" width="1600" height="1200" style="object-position:50% 55%" alt="Sıra halinde reformer aletleri, turuncu pilates topları ve altın logolu duvar"><figcaption><b>Ferah, aydınlık ders salonu</b><span>Reformer, Cadillac ve duvar barları</span></figcaption></figure>
+    <figure class="slide"><img src="vitrin-temiz.jpg" width="1448" height="1086" loading="lazy" style="object-position:50% 45%" alt="Özge Kaplan Pilates Stüdyosu vitrini"><figcaption><b>Gülyalı Caddesi No:1/B</b><span>Pendik Kavakpınar, İstanbul</span></figcaption></figure>
+    <figure class="slide"><img src="studyo-on.jpg" width="1200" height="1600" loading="lazy" style="object-position:50% 48%" alt="İki reformer aleti, turuncu toplar ve ışıklı Özge Kaplan logosu"><figcaption><b>Reformer pilates</b><span>Birebir, düet ve küçük grup dersleri</span></figcaption></figure>
+    <figure class="slide"><img src="studyo-ic.jpg" width="1200" height="1600" loading="lazy" style="object-position:50% 55%" alt="Cadillac aleti, reformerlar ve karşılama masası"><figcaption><b>Sadece kadınlara özel</b><span>Rahat ve samimi bir ortam</span></figcaption></figure>
+    <div class="sl-ctl">
+      <div id="dots" style="display:flex"></div><span class="sp"></span>
+      <button class="nb" type="button" id="sprev" aria-label="Önceki"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="nb" type="button" id="snext" aria-label="Sonraki"><svg viewBox="0 0 20 20"><path d="M7.5 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+  <div class="hero">
+    <div>
+      <span class="tag" data-k="giris_etiket">Sadece kadınlara özel · Pendik, İstanbul</span>
+      <h1 data-k="giris_baslik">Kendine ayırdığın <span class="goldtxt">en iyi</span> bir saat.</h1>
+    </div>
+    <div>
+      <p class="lead" data-k="giris_yazi">Pendik Kavakpınar'da reformer ve mat pilates, fitness, zumba ve crunch dersleri. Küçük gruplar, kadın eğitmen, rahat bir ortam.</p>
+      <div class="cta">
+        <a class="btn btn-a wa" href="https://wa.me/905542121111" data-k="giris_buton1">WhatsApp'tan deneme dersi al</a>
+        <a class="btn btn-o" href="#dersler" data-k="giris_buton2">Dersleri gör</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="dersler" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
+  <div class="head"><div><div class="rule" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M7 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="currentColor"/></svg></div><h2 data-k="dersler_baslik">Dersler</h2></div><p class="lead" data-k="dersler_yazi">Her seviyeye uygun; ilk kez başlayanlar için eğitmen eşliğinde tanışma dersi.</p></div>
+  <div class="grid" id="classes"></div>
+</div></section>
+
+<section class="band gal" id="studyo"><div class="wrap">
+  <div class="head">
+    <div><div class="rule" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M7 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="currentColor"/></svg></div><h2 data-k="studyo_baslik">Stüdyomuz</h2><p class="lead" style="margin-top:12px" data-k="studyo_yazi">Ferah, aydınlık ve tertemiz. Gelmeden önce bir göz at.</p></div>
+    <div class="arrows"><button type="button" id="prev" aria-label="Önceki fotoğraf"><svg viewBox="0 0 20 20"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" id="next" aria-label="Sonraki fotoğraf"><svg viewBox="0 0 20 20"><path d="M7.5 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  </div>
+  <div class="strip" id="strip" tabindex="0" aria-label="Stüdyo fotoğrafları">
+    <figure><img src="studyo-on.jpg" width="1200" height="1600" loading="lazy" alt="İki reformer aleti, duvar barları, turuncu toplar ve ışıklı Özge Kaplan logosu"><figcaption><em>Reformer ve Duvar Barı</em><small>ÇALIŞMA KÖŞESİ</small></figcaption></figure>
+    <figure class="w"><img src="studyo-genis.jpg" width="1600" height="1200" loading="lazy" alt="Stüdyonun genel görünümü, sıra halinde reformerlar ve aynalar"><figcaption><em>Ders Salonu</em><small>FERAH · AYDINLIK</small></figcaption></figure>
+    <figure><img src="studyo-ic.jpg" width="1200" height="1600" loading="lazy" alt="Cadillac aleti, reformerlar ve girişteki karşılama masası"><figcaption><em>Cadillac ve Karşılama</em><small>GİRİŞ ALANI</small></figcaption></figure>
+    <figure class="w"><img src="vitrin-temiz.jpg" width="1448" height="1086" loading="lazy" alt="Özge Kaplan Pilates Stüdyosu vitrini, Gülyalı Caddesi No:1/B"><figcaption><em>Vitrinimiz</em><small>GÜLYALI CADDESİ · PENDİK</small></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band why" id="neden"><div class="wrap">
+  <div class="rule" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M7 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="currentColor"/></svg></div>
+  <h2 data-k="neden_baslik">Neden <span class="goldtxt">Özge Kaplan</span> Pilates?</h2>
+  <p class="lead" style="margin-top:14px" data-k="neden_yazi">Spor salonu kalabalığı yok. Sana göre ayarlanan dersler ve seni tanıyan bir eğitmen var.</p>
+  <div class="whyg">
+    <div data-card><h3 data-k="neden1_baslik">Sadece kadınlara özel</h3><p data-k="neden1_yazi">Rahat hareket edebileceğin, sadece kadınlardan oluşan bir stüdyo.</p></div>
+    <div data-card><h3 data-k="neden2_baslik">Küçük gruplar</h3><p data-k="neden2_yazi">Eğitmen herkesin duruşunu ve nefesini tek tek takip eder.</p></div>
+    <div data-card><h3 data-k="neden3_baslik">Her seviyeye uygun</h3><p data-k="neden3_yazi">Hiç pilates yapmamış olsan da ilk dersten itibaren uyum sağlarsın.</p></div>
+    <div data-card><h3 data-k="neden4_baslik">Mahallede, yakında</h3><p data-k="neden4_yazi">Pendik Kavakpınar'da, Gülyalı Caddesi üzerinde; işten ya da evden kolayca ulaş.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="program"><div class="wrap">
+  <div class="head"><h2 data-k="program_baslik">Haftalık program</h2><p class="lead" data-k="program_yazi">Önce dersini, sonra gününü seç. Pazartesi–Cumartesi 10:00–22:00 arası her saat başı ders var; müsait saate WhatsApp'tan yerini ayırt.</p></div>
+  <div class="types" role="tablist" aria-label="Ders türü" id="types"></div>
+  <div class="days" role="tablist" aria-label="Günler" id="days"></div>
+  <div class="legend" id="legend"><span><i style="background:var(--wa)"></i>Müsait</span><span><i style="background:var(--accent)"></i>Son yerler</span><span><i style="background:var(--red)"></i>Dolu</span></div>
+  <ul class="slots" id="slots" aria-live="polite"></ul>
+  <div class="flex" id="flex" hidden>
+    <p class="flex-lead" data-k="program_serbest_yazi">Randevu gerekmez. Aşağıdaki saatler arasında istediğin zaman gel, antrenmanını yap.</p>
+    <ul class="flex-days" id="flexDays"></ul>
+    <a class="btn btn-a wa" id="flexBtn" data-msg="fitness salonu hakkında bilgi almak istiyorum." data-k="program_serbest_buton">Fitness için bilgi al</a>
+  </div>
+  <p class="note" id="pnote" data-k="program_not">Pazar günleri stüdyo kapalıdır. Yerini ayırtmadan önce WhatsApp'tan teyit alman yeterli.</p>
+</div></section>
+
+<section class="band" id="paketler"><div class="wrap">
+  <div class="head"><h2 data-k="paketler_baslik">Paketler</h2><p class="lead" data-k="paketler_yazi">Güncel fiyatlar ve kampanyalar için WhatsApp'tan yazman yeterli.</p></div>
+  <div class="pk">
+    <div data-card><h3 data-k="paket1_ad">Grup Reformer</h3><ul data-k="paket1_maddeler"><li>Küçük grup, aletli ders</li><li>Haftada 2 veya 3 gün</li><li>Aylık paket</li></ul><a class="btn btn-o wa" data-msg="Grup reformer paketi hakkında bilgi almak istiyorum." href="https://wa.me/905542121111" data-k="paket1_buton">Fiyat sor</a></div>
+    <div class="hot" data-card><span class="star" data-k="paket2_rozet">Sana özel</span><h3 data-k="paket2_ad">Birebir / Düet Reformer</h3><ul data-k="paket2_maddeler"><li>Sadece sana özel program</li><li>Tek kişi veya arkadaşınla iki kişi</li><li>Esnek saatler</li></ul><a class="btn btn-a wa" data-msg="Birebir/düet reformer hakkında bilgi almak istiyorum." href="https://wa.me/905542121111" data-k="paket2_buton">Fiyat sor</a></div>
+    <div data-card><h3 data-k="paket3_ad">Mat, Fitness ve Zumba</h3><ul data-k="paket3_maddeler"><li>Mat pilates, fitness, zumba, crunch</li><li>Grup dersleri</li><li>Aylık paket</li></ul><a class="btn btn-o wa" data-msg="Mat pilates / fitness / zumba paketleri hakkında bilgi almak istiyorum." href="https://wa.me/905542121111" data-k="paket3_buton">Fiyat sor</a></div>
+  </div>
+</div></section>
+
+<section class="band trial" id="deneme"><div class="wrap tgrid">
+  <div>
+    <h2 data-k="deneme_baslik">Deneme dersine gel, stüdyoyu tanı.</h2>
+    <p class="lead" style="margin-top:14px" data-k="deneme_yazi">Formu doldur. Mesajın hazır olarak WhatsApp'ta açılır, sen sadece gönder'e basarsın. Sana uygun saati birlikte ayarlarız.</p>
+    <img id="denemeMedia" src="studyo-on.jpg" width="1200" height="1600" alt="Reformer aletleri ve turuncu pilates topları">
+  </div>
+  <form id="f" novalidate>
+    <label for="fn">Adın<input id="fn" autocomplete="given-name" placeholder="Örn. Ayşe"></label>
+    <label for="fc">İlgilendiğin ders<select id="fc"></select></label>
+    <label for="ft">Sana uygun zaman<select id="ft"><option>Sabah</option><option>Öğle</option><option>Akşam</option><option>Hafta sonu</option></select></label>
+    <a class="btn" id="fsend" href="https://wa.me/905542121111" data-k="deneme_buton">WhatsApp'ta gönder</a>
+    <p class="ok" data-k="deneme_not">WhatsApp yoksa ara: 0554 212 11 11</p>
+  </form>
+</div></section>
+
+<section class="band" id="iletisim"><div class="wrap cwrap">
+  <img id="iletisimMedia" src="vitrin-temiz.jpg" width="1448" height="1086" alt="Özge Kaplan Pilates Stüdyosu'nun cadde vitrini">
+  <div>
+    <h2 style="margin-bottom:26px" data-k="iletisim_baslik">Bizi kolayca bulursun</h2>
+    <div class="cgrid">
+      <div><h3 data-k="iletisim_adres_baslik">Adres</h3><p data-k="iletisim_adres">Kavakpınar Mah. Gülyalı Cd. No:1/B<br>Pendik / İstanbul</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&query=Kavakp%C4%B1nar+Mah.+G%C3%BClyal%C4%B1+Cd.+No%3A1%2FB+Pendik+%C4%B0stanbul" id="mapLink">Haritada aç →</a></p></div>
+      <div><h3 data-k="iletisim_telefon_baslik">Telefon ve WhatsApp</h3><p><a href="tel:+905542121111" id="telLink">0554 212 11 11</a></p><p style="margin-top:8px"><a class="wa" href="https://wa.me/905542121111">WhatsApp'tan yaz →</a></p></div>
+      <div><h3 data-k="iletisim_instagram_baslik">Instagram</h3><p><a href="https://www.instagram.com/ozgekaplan.pilates/" id="igLink">@ozgekaplan.pilates</a></p></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><a class="logo" href="#top"><img src="logo.png" width="48" height="48" alt=""><span><b class="goldtxt">ÖZGE KAPLAN</b><small>PİLATES STÜDYOSU</small></span></a><span data-k="alt_adres">Kavakpınar Mah. Gülyalı Cd. No:1/B, Pendik / İstanbul · 0554 212 11 11</span><span data-k="alt_telif">© Özge Kaplan Pilates Stüdyosu · Pendik, İstanbul</span></div></footer>
+
+<a class="fab wa" href="https://wa.me/905542121111" aria-label="WhatsApp'tan yaz">
+  <svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4Z"/></svg>
+</a>
+
+<script>
+{
+/* ===== GOOGLE E-TABLO =====
+   Sitenin tüm listeleri tek bir Google E-Tablo'dan okunur. Sekmeler: Program, Metinler, Görseller, Bölümler
+   Tablo "Bağlantıya sahip olan herkes: Görüntüleyen" olarak paylaşılmalı.
+   Tablo okunamazsa sitenin yanındaki .csv dosyaları kullanılır. */
+const TABLO='https://docs.google.com/spreadsheets/d/1Xff2XTMdY72jyCyoZqCIZxOsv3mMouyhMCp9IsFgZko/edit';
+const tabloId=(String(TABLO).match(/\/d\/([a-zA-Z0-9_-]{20,})/)||[])[1]||(/^[a-zA-Z0-9_-]{20,}$/.test(TABLO)?TABLO:'');
+const getCSV=async(tab,file)=>{
+ const tryGet=async u=>{try{const r=await fetch(u,{cache:'no-store'});if(!r.ok)return '';const t=await r.text();return /^\s*</.test(t)?'':t}catch(e){return ''}};
+ if(tabloId){const t=await tryGet(`https://docs.google.com/spreadsheets/d/${tabloId}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(tab)}&t=${Date.now()}`);if(t.trim())return t}
+ return tryGet(file+'?t='+Date.now());
+};
+let WA_NUM='905542121111',WA_HELLO='Merhaba, ';
+const link=m=>'https://wa.me/'+WA_NUM+'?text='+encodeURIComponent(WA_HELLO+m);
+const O='#e8661c',G='#b8893a';
+const icon=c=>`<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="var(--beige)" stroke="${G}" stroke-width="1"/>${c}</svg>`;
+const classes=[
+ {n:'Reformer Pilates',d:'Aletle çalışılan, duruşu düzelten, kası sıkılaştıran pilates. Birebir, düet ya da küçük grup.',l:'Her seviye',i:`<rect x="9" y="26" width="30" height="6" rx="2" fill="${O}"/><rect x="11" y="32" width="3" height="6" fill="${G}"/><rect x="34" y="32" width="3" height="6" fill="${G}"/><path d="M13 26v-8h5" stroke="${G}" stroke-width="2.5" fill="none" stroke-linecap="round"/>`},
+ {n:'Mat Pilates',d:'Kendi vücut ağırlığınla, minder üzerinde; karın, bel ve esneklik odaklı.',l:'Başlangıç ve orta',i:`<rect x="10" y="28" width="28" height="6" rx="3" fill="${O}"/><circle cx="16" cy="18" r="4" fill="${G}"/><path d="M19 22l8 5 8-9" stroke="${G}" stroke-width="3" fill="none" stroke-linecap="round"/>`},
+ {n:'Fitness',d:'Güç ve kondisyon: ağırlık, direnç bandı ve fonksiyonel hareketler.',l:'Her seviye',i:`<rect x="12" y="21" width="24" height="6" rx="2" fill="${G}"/><rect x="9" y="16" width="5" height="16" rx="2" fill="${O}"/><rect x="34" y="16" width="5" height="16" rx="2" fill="${O}"/>`},
+ {n:'Zumba',d:'Müzik eşliğinde dans tadında kardiyo. Hem eğlenceli hem yağ yakıcı.',l:'Herkes için',i:`<path d="M20 14v16a4 4 0 1 1-3-3.9V16l14-3v14a4 4 0 1 1-3-3.9V14Z" fill="${O}"/>`},
+ {n:'Crunch',d:'Karın ve core bölgesine odaklanan kısa ve yoğun dersler.',l:'Orta seviye',i:`<circle cx="24" cy="24" r="9" fill="none" stroke="${O}" stroke-width="4"/><circle cx="24" cy="24" r="3" fill="${G}"/>`}
+];
+document.getElementById('classes').innerHTML=classes.map((c,i)=>`<article class="cls" data-card>${icon(c.i)}<h3 data-k="ders${i+1}_ad">${c.n}</h3><p data-k="ders${i+1}_aciklama">${c.d}</p><span class="lvl" data-k="ders${i+1}_seviye">${c.l}</span></article>`).join('');
+document.getElementById('fc').innerHTML=classes.map(c=>`<option>${c.n}</option>`).join('')+'<option>Henüz karar vermedim</option>';
+
+/* ===== GÖRSELLER =====
+   Sitedeki fotoğraf ve videolar gorseller.csv listesinden okunur (Google E-Tablo bağlantısı da olabilir).
+   Sütunlar: Bölüm, Dosya, Başlık, Alt yazı, Odak
+   Bölüm: slayt · studyo · deneme · iletisim
+   Dosya: img klasöründeki dosyanın adı (ör. yeni-foto.jpg veya tanitim.mp4)
+   Odak (isteğe bağlı): üst · orta · alt — kırparken fotoğrafın hangi kısmı görünsün
+   Liste okunamazsa sayfadaki mevcut fotoğraflar kalır. */
+const sl=document.getElementById('slider'),dotsEl=document.getElementById('dots'),strip=document.getElementById('strip');
+const DUR=5000,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let slides=[],dots=[],cur=0,timer=null,paused=false;
+const restart=()=>{
+ clearTimeout(timer);sl.classList.remove('run');
+ if(still||paused||document.hidden||slides.length<2)return;
+ void sl.offsetWidth;sl.classList.add('run');
+ timer=setTimeout(()=>go(cur+1),DUR);
+};
+const go=i=>{
+ if(!slides.length)return;
+ cur=(i+slides.length)%slides.length;
+ slides.forEach((s,k)=>{const on=k===cur;s.classList.toggle('on',on);s.setAttribute('aria-hidden',!on);
+  const v=s.querySelector('video');if(v){if(on){v.currentTime=0;v.play().catch(()=>{})}else v.pause()}});
+ dots.forEach((d,k)=>{d.classList.toggle('on',k===cur);d.setAttribute('aria-current',k===cur)});
+ const nx=slides[(cur+1)%slides.length].querySelector('img');if(nx)nx.loading='eager';
+ restart();
+};
+const initSlider=()=>{
+ slides=[...sl.querySelectorAll('.slide')];
+ dotsEl.innerHTML=slides.map((s,i)=>`<button class="dot" type="button" aria-label="${i+1}. görsel"><i></i></button>`).join('');
+ dots=[...dotsEl.children];
+ dots.forEach((d,k)=>d.addEventListener('click',()=>go(k)));
+ sl.querySelector('.sl-ctl').style.display=slides.length<2?'none':'';
+ go(0);
+};
+document.getElementById('sprev').addEventListener('click',()=>go(cur-1));
+document.getElementById('snext').addEventListener('click',()=>go(cur+1));
+const pause=v=>{paused=v;restart()};
+sl.addEventListener('mouseenter',()=>pause(true));sl.addEventListener('mouseleave',()=>pause(false));
+sl.addEventListener('focusin',()=>pause(true));sl.addEventListener('focusout',()=>pause(false));
+document.addEventListener('visibilitychange',restart);
+let x0=null;
+sl.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+sl.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));x0=null});
+initSlider();
+
+const step=dir=>{const f=strip.querySelector('figure');strip.scrollBy({left:dir*((f?f.offsetWidth:320)+16),behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+strip.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});
+
+const focusOf=v=>{const t=low(v||'');if(!t||t=='orta')return '50% 50%';if(t.startsWith('üst')||t=='ust')return '50% 20%';if(t=='alt')return '50% 80%';
+ return /^[\d.% a-z]+$/.test(t)?t:'50% 50%'};
+const isVid=f=>/\.(mp4|webm|mov|m4v)$/i.test(f);
+const media=(it,lazy)=>{
+ const src=encodeURI(it.dosya.replace(/^img\//,'')),st=`object-position:${esc(focusOf(it.odak))}`;
+ return isVid(it.dosya)
+  ?`<video src="${esc(src)}" style="${st}" muted playsinline loop autoplay preload="metadata" aria-label="${esc(it.baslik)}"></video>`
+  :`<img src="${esc(src)}" style="${st}" ${lazy?'loading="lazy"':''} alt="${esc(it.baslik||'Özge Kaplan Pilates Stüdyosu')}">`;
+};
+const markWide=root=>root.querySelectorAll('figure').forEach(f=>{
+ const m=f.querySelector('img,video');if(!m)return;
+ const set=()=>{const w=m.naturalWidth||m.videoWidth,h=m.naturalHeight||m.videoHeight;if(w&&h)f.classList.toggle('w',w>h)};
+ if(m.tagName=='IMG'){m.complete?set():m.addEventListener('load',set)}else m.addEventListener('loadedmetadata',set);
+});
+const applyGorsel=txt=>{
+ const rows=parseCSV(txt.replace(/^﻿/,'')).filter(r=>r.some(c=>c.trim()));if(rows.length<2)return;
+ const h=rows[0].map(low),ix=k=>h.findIndex(x=>x.startsWith(k));
+ const ci={b:ix('böl'),d:ix('dosya'),t:ix('başl'),a:ix('alt'),o:ix('odak')};if(ci.b<0||ci.d<0)return;
+ const g={slayt:[],studyo:[],deneme:[],iletisim:[]};
+ rows.slice(1).forEach(r=>{
+  let b=low(r[ci.b]||'').replace('ü','u').replace('ş','s').replace(/[ıi]/g,'i');
+  b=b.startsWith('sla')?'slayt':b.startsWith('stu')?'studyo':b.startsWith('den')?'deneme':b.startsWith('ile')?'iletisim':'';
+  const dosya=(r[ci.d]||'').trim();if(!b||!dosya)return;
+  g[b].push({dosya,baslik:(r[ci.t]||'').trim(),alt:ci.a>=0?(r[ci.a]||'').trim():'',odak:ci.o>=0?r[ci.o]:''});
+ });
+ if(g.slayt.length){
+  sl.querySelectorAll('.slide').forEach(x=>x.remove());
+  sl.insertAdjacentHTML('afterbegin',g.slayt.map((it,i)=>`<figure class="slide${i?'':' on'}">${media(it,i>0)}${it.baslik||it.alt?`<figcaption>${it.baslik?`<b>${esc(it.baslik)}</b>`:''}${it.alt?`<span>${esc(it.alt)}</span>`:''}</figcaption>`:''}</figure>`).join(''));
+  initSlider();
+ }
+ if(g.studyo.length){
+  strip.innerHTML=g.studyo.map(it=>`<figure>${media(it,true)}${it.baslik||it.alt?`<figcaption>${it.baslik?`<em>${esc(it.baslik)}</em>`:''}${it.alt?`<small>${esc(it.alt.toLocaleUpperCase('tr'))}</small>`:''}</figcaption>`:''}</figure>`).join('');
+  markWide(strip);
+ }
+ [['deneme','denemeMedia'],['iletisim','iletisimMedia']].forEach(([k,id])=>{
+  const el=document.getElementById(id);if(!g[k].length||!el)return;
+  el.outerHTML=media(g[k][0],false).replace(/^<(img|video)/,`<$1 id="${id}"`);
+ });
+};
+
+
+/* ===== HAFTALIK PROGRAM =====
+   Doluluk durumu şu sırayla okunur:
+   1) TABLO doluysa: Google E-Tablo'nun "Program" sekmesinden
+   2) Değilse: sitenin yanındaki program.csv dosyasından
+   3) İkisi de okunamazsa: tüm saatler "Müsait" gösterilir
+   Hücreye yazılacaklar: boş bırak (ya da "müsait" yaz) = Müsait · "az" = Son yerler · "dolu" = Dolu
+   İstersen ders adını da yaz: "Zumba", "Reformer dolu", "Mat az" gibi. */
+const DAYS=['Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'];
+const HOURS=[10,11,12,13,14,15,16,17,18,19,20,21];
+const pad=h=>String(h).padStart(2,'0')+':00';
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const low=v=>String(v).toLocaleLowerCase('tr').trim();
+let TYPES=['Reformer Pilates','Mat Pilates','Fitness','Zumba','Crunch'];
+const blankWeek=()=>{const w={};DAYS.forEach(d=>w[d]=HOURS.map(h=>({t:h,n:'',s:'bos'})));return w};
+let sched={};TYPES.forEach(t=>sched[t]=blankWeek());
+let FLEX={'Fitness':Object.fromEntries(DAYS.map(d=>[d,'12:00 – 21:00']))};
+const parseCell=v=>{
+ let t=low(v),s='bos';
+ if(/\bdolu\b|^x$|^d$/.test(t))s='dolu';else if(/\baz\b|son yer|^a$/.test(t))s='az';
+ let n=String(v).replace(/dolu|son yerler?|\baz\b|\bboş\b|\bbos\b|müsait|musait|^\s*[xda]\s*$/gi,'').replace(/[-–·,:/]+\s*$/,'').trim();
+ return {n,s};
+};
+const parseCSV=txt=>{
+ const first=txt.split('\n')[0],D=(first.split(';').length>first.split(',').length)?';':',';
+ const rows=[];let row=[],f='',q=false;
+ for(let i=0;i<txt.length;i++){const c=txt[i];
+  if(q){if(c=='"'){if(txt[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
+  else if(c=='"')q=true;else if(c===D){row.push(f);f=''}else if(c=='\n'){row.push(f);rows.push(row);row=[];f=''}else if(c!='\r')f+=c}
+ row.push(f);rows.push(row);return rows;
+};
+const applyCSV=txt=>{
+ const rows=parseCSV(txt.replace(/^﻿/,''));if(rows.length<2)return false;
+ const head=rows[0].map(low),col={};
+ DAYS.forEach(d=>{const i=head.indexOf(low(d));if(i>=0)col[d]=i});
+ if(!Object.keys(col).length)return false;
+ const di=head.findIndex(x=>x.startsWith('ders')),si=Math.max(0,head.findIndex(x=>x.startsWith('saat')));
+ const ns={},order=[],nf={};
+ rows.slice(1).forEach(r=>{
+  const ty0=(di>=0?String(r[di]||'').trim():'')||TYPES[0];
+  if(low(r[si]).startsWith('serbest')){nf[ty0]={};for(const d in col)nf[ty0][d]=String(r[col[d]]||'').trim();if(!order.includes(ty0))order.push(ty0);return}
+  const m=String(r[si]||'').match(/(\d{1,2})/);if(!m)return;
+  const hi=HOURS.indexOf(+m[1]);if(hi<0)return;
+  const ty=(di>=0?String(r[di]||'').trim():'')||TYPES[0];
+  if(!ns[ty]){ns[ty]=blankWeek();order.push(ty)}
+  for(const d in col)ns[ty][d][hi]={t:HOURS[hi],...parseCell(r[col[d]]||'')};
+ });
+ if(!order.length)return false;
+ order.forEach(t=>{if(!ns[t])ns[t]=blankWeek()});
+ sched=ns;TYPES=order;FLEX=nf;if(!TYPES.includes(curType))curType=TYPES[0];
+ return true;
+};
+const dEl=document.getElementById('days'),sEl=document.getElementById('slots'),tEl=document.getElementById('types');
+let curDay,curType=TYPES[0];
+const label={bos:'Müsait',az:'Son yerler',dolu:'Dolu'};
+const flexEl=document.getElementById('flex'),legEl=document.getElementById('legend');
+const showFlex=()=>{
+ const f=FLEX[curType];
+ document.getElementById('flexDays').innerHTML=DAYS.map(d=>{const h=f[d]||'';const off=!h||/kapal/i.test(h);
+  return `<li class="${off?'off':''}"><b>${d}</b><span>${esc(off?'Kapalı':h)}</span></li>`}).join('')+'<li class="off"><b>Pazar</b><span>Kapalı</span></li>';
+ document.getElementById('flexBtn').dataset.msg=curType+' hakkında bilgi almak istiyorum.';
+ waLinks();
+};
+const show=d=>{
+ curDay=d;
+ const fx=!!FLEX[curType];
+ flexEl.hidden=!fx;dEl.hidden=fx;legEl.hidden=fx;sEl.hidden=fx;
+ if(fx){showFlex();return}
+ dEl.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.d===d));
+ sEl.innerHTML=sched[curType][d].map(x=>{
+  const tm=`${pad(x.t)} – ${pad(x.t+1)}`,nm=x.n||curType;
+  const act=x.s=='dolu'?'<span class="full"><i></i>Dolu</span>':`<a class="pill" href="${esc(link(d+' '+tm+' '+nm+' dersine katılmak istiyorum.'))}">Yer ayırt</a>`;
+  return `<li class="st-${x.s}"><time>${tm}</time><div><b>${esc(nm)}</b><small>${label[x.s]}</small></div>${act}</li>`;
+ }).join('');
+};
+const drawTypes=()=>{
+ tEl.innerHTML=TYPES.map(t=>`<button type="button" role="tab" data-t="${esc(t)}" aria-selected="${t===curType}">${esc(t)}</button>`).join('');
+};
+const drawDays=()=>{
+ if(FLEX[curType]){dEl.innerHTML='';return}
+ dEl.innerHTML=DAYS.map(d=>{const free=sched[curType][d].filter(x=>x.s!='dolu').length;
+  return `<button role="tab" data-d="${d}">${d}<small>${free?free+' müsait saat':'Tümü dolu'}</small></button>`}).join('');
+};
+dEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.d)});
+tEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;curType=b.dataset.t;render()});
+const todayName=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'][new Date().getDay()];
+const render=()=>{drawTypes();drawDays();show(curDay||(DAYS.includes(todayName)?todayName:'Pazartesi'))};
+render();
+(async()=>{const t=await getCSV('Program','program.csv');if(t&&applyCSV(t))render()})();
+
+const waLinks=()=>document.querySelectorAll('a.wa').forEach(a=>{a.href=link(a.dataset.msg||'deneme dersi hakkında bilgi almak istiyorum.')});
+waLinks();
+const fs=document.getElementById('fsend'),upd=()=>{
+ const n=document.getElementById('fn').value.trim();
+ fs.href=link(`${n?'ben '+n+'. ':''}${document.getElementById('fc').value} için deneme dersi almak istiyorum. Bana uygun zaman: ${document.getElementById('ft').value}.`);
+};
+document.getElementById('f').addEventListener('input',upd);document.getElementById('f').addEventListener('submit',e=>e.preventDefault());upd();
+/* ===== YAZILAR =====
+   Sitedeki yazılar metinler.csv listesinden okunur (Google E-Tablo bağlantısı da olabilir).
+   Sütunlar: Anahtar (değiştirme), Metin (değiştir), Nerede (açıklama)
+   *yıldız arası* altın renk olur · hücre içinde alt satıra geçmek satır atlatır
+   Maddelerde | ile ayır · "gizle" yazarsan o yazı/kart sitede görünmez */
+const rich=v=>esc(v).replace(/\*([^*]+)\*/g,'<span class="goldtxt">$1</span>').replace(/\r?\n/g,'<br>');
+const applyMetin=txt=>{
+ const rows=parseCSV(txt.replace(/^﻿/,''));if(rows.length<2)return;
+ const T={};rows.slice(1).forEach(r=>{const k=(r[0]||'').trim();if(k)T[k]=r[1]??''});
+ const A=k=>String(T['ayar_'+k]??'').trim();
+ /* --- AYARLAR --- */
+ let tel=A('telefon');
+ let wa=A('whatsapp').replace(/\D/g,'');
+ if(wa){if(wa.startsWith('0'))wa='9'+wa;else if(wa.length===10)wa='90'+wa;WA_NUM=wa}
+ if(A('whatsapp_selam'))WA_HELLO=A('whatsapp_selam')+' ';
+ if(tel){const t=document.getElementById('telLink');t.textContent=tel;let d=tel.replace(/\D/g,'');if(d.startsWith('0'))d='9'+d;else if(d.length===10)d='90'+d;t.href='tel:+'+d}
+ tel=tel||document.getElementById('telLink').textContent;
+ const ig=A('instagram').replace(/^@/,'').replace(/^https?:\/\/(www\.)?instagram\.com\//,'').replace(/\/.*$/,'');
+ if(ig){const g=document.getElementById('igLink');g.textContent='@'+ig;g.href='https://www.instagram.com/'+encodeURIComponent(ig)+'/'}
+ if(A('harita_adres'))document.getElementById('mapLink').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(A('harita_adres'));
+ const hex=v=>/^#[0-9a-f]{3,8}$/i.test(v)?v:'';
+ const rs=document.documentElement.style;
+ if(hex(A('renk_vurgu')))rs.setProperty('--accent',A('renk_vurgu'));
+ if(hex(A('renk_altin'))){rs.setProperty('--goldA',A('renk_altin'));rs.setProperty('--gold',A('renk_altin'))}
+ if(hex(A('renk_koyu')))rs.setProperty('--esp',A('renk_koyu'));
+ if(hex(A('renk_zemin')))rs.setProperty('--bg',A('renk_zemin'));
+ TEL_NOW=tel;IG_NOW=ig?'@'+ig:document.getElementById('igLink').textContent;
+ const fill=v=>String(v).replace(/\{telefon\}/g,tel).replace(/\{instagram\}/g,ig?'@'+ig:document.getElementById('igLink').textContent);
+ for(const k in T)T[k]=fill(T[k]);
+ waLinks();render();
+ document.querySelectorAll('[data-k]').forEach(el=>{
+  const k=el.dataset.k;if(!(k in T))return;
+  const v=String(T[k]).trim(),box=el.closest('[data-card]')||el;
+  if(low(v)==='gizle'){box.hidden=true;return}
+  if(box!==el&&el.matches('h3'))box.hidden=false;else el.hidden=false;
+  if(el.tagName==='META')el.setAttribute('content',v);
+  else if(el.tagName==='UL')el.innerHTML=v.split('|').map(x=>x.trim()).filter(Boolean).map(x=>`<li>${rich(x)}</li>`).join('');
+  else el.innerHTML=rich(v);
+ });
+ const ds=[...document.querySelectorAll('#classes .cls:not([hidden]) h3')].map(h=>h.textContent);
+ document.getElementById('fc').innerHTML=ds.map(n=>`<option>${esc(n)}</option>`).join('')+'<option>Henüz karar vermedim</option>';
+ upd();
+};
+/* ===== BÖLÜMLER =====
+   bolumler.csv: sayfadaki bölümlerin sırası, gösterilip gizlenmesi, menü adları ve yeni bölümler.
+   Sütunlar: Bölüm, Göster, Menüde, Tür, Zemin, Başlık, Yazı, Görsel, Buton yazısı, Buton bağlantısı
+   Hazır bölümler: giris, dersler, studyo, neden, program, paketler, deneme, iletisim
+   Yeni bölüm türleri: yazi · gorsel · kartlar   Zemin: acik · bej · koyu
+   Buton bağlantısı: whatsapp · #program gibi bir bölüm · https://... adres */
+let TEL_NOW='',IG_NOW='';
+const fillNow=v=>String(v).replace(/\{telefon\}/g,TEL_NOW).replace(/\{instagram\}/g,IG_NOW);
+const STAR='<div class="rule" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M7 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="currentColor"/></svg></div>';
+const BUILTIN=['giris','dersler','studyo','neden','program','paketler','deneme','iletisim'];
+const slug=v=>low(v).replace(/ç/g,'c').replace(/ğ/g,'g').replace(/ı/g,'i').replace(/ö/g,'o').replace(/ş/g,'s').replace(/ü/g,'u').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const yes=v=>!/^(hayır|hayir|h|gizle|0|yok)$/.test(low(v||''));
+const btnHTML=(t,u)=>{
+ if(!t)return '';u=String(u||'').trim();
+ if(!u||low(u)==='whatsapp')return `<a class="btn btn-a wa" data-msg="${esc(t)} hakkında bilgi almak istiyorum.">${rich(fillNow(t))}</a>`;
+ if(/^#[a-z0-9-]+$/i.test(u)||/^https?:\/\//i.test(u))return `<a class="btn btn-a" href="${esc(u)}">${rich(fillNow(t))}</a>`;
+ return '';
+};
+const newSection=b=>{
+ const z={bej:'z-bej',koyu:'z-koyu'}[slug(b.zemin)]||'';
+ const t=rich(fillNow(b.baslik)),y=b.yazi;
+ const head=`${STAR}${t?`<h2>${t}</h2>`:''}`;
+ const tur=slug(b.tur);
+ let inner;
+ if(tur==='kartlar'){
+  const cards=String(y).split('|').map(x=>x.trim()).filter(Boolean).map(x=>{const i=x.indexOf(':');const h=i>0?x.slice(0,i):x,d=i>0?x.slice(i+1):'';
+   return `<div class="ycard"><h3>${rich(fillNow(h.trim()))}</h3>${d?`<p>${rich(fillNow(d.trim()))}</p>`:''}</div>`}).join('');
+  inner=`<div class="wrap">${head}<div class="ycards">${cards}</div>${b.btn?`<div class="cta" style="margin-top:28px">${btnHTML(b.btn,b.link)}</div>`:''}</div>`;
+ }else if(tur==='gorsel'&&b.gorsel){
+  inner=`<div class="wrap ysplit"><div class="ymedia">${media({dosya:b.gorsel,baslik:b.baslik,odak:''},true)}</div><div>${head}${y?`<p class="lead" style="margin-top:14px">${rich(fillNow(y))}</p>`:''}${b.btn?`<div class="cta" style="margin-top:24px">${btnHTML(b.btn,b.link)}</div>`:''}</div></div>`;
+ }else{
+  inner=`<div class="wrap ytext">${head}${y?`<p class="lead" style="margin-top:14px">${rich(fillNow(y))}</p>`:''}${b.btn?`<div class="cta" style="margin-top:24px">${btnHTML(b.btn,b.link)}</div>`:''}</div>`;
+ }
+ const sec=document.createElement('section');sec.className='band ysec '+z;sec.id=b.id;sec.innerHTML=inner;return sec;
+};
+const applyBolum=txt=>{
+ const rows=parseCSV(txt.replace(/^﻿/,'')).filter(r=>r.some(c=>c.trim()));if(rows.length<2)return;
+ const h=rows[0].map(low),ix=k=>h.findIndex(x=>x.startsWith(k));
+ const c={id:ix('böl'),g:ix('göst'),m:ix('menü'),t:ix('tür'),z:ix('zem'),b:ix('başl'),y:ix('yaz'),v:ix('görs'),bt:ix('buton y'),bl:ix('buton b')};
+ if(c.id<0)return;
+ const v=(r,k)=>c[k]>=0?(r[c[k]]||'').trim():'';
+ const main=document.querySelector('main'),seen=new Set(),menu=[];
+ document.querySelectorAll('main>section.ysec').forEach(x=>x.remove());
+ rows.slice(1).forEach(r=>{
+  const id=slug(v(r,'id'));if(!id||seen.has(id))return;seen.add(id);
+  let sec=document.getElementById(id);
+  if(!BUILTIN.includes(id))sec=newSection({id,tur:v(r,'t'),zemin:v(r,'z'),baslik:v(r,'b'),yazi:v(r,'y'),gorsel:v(r,'v'),btn:v(r,'bt'),link:v(r,'bl')});
+  if(!sec||sec.tagName!=='SECTION')return;
+  const show=yes(v(r,'g'));sec.hidden=!show;main.appendChild(sec);
+  if(show&&v(r,'m'))menu.push([id,v(r,'m')]);
+ });
+ BUILTIN.forEach(id=>{if(!seen.has(id)){const x=document.getElementById(id);if(x)main.appendChild(x)}});
+ if(c.m>=0)document.getElementById('menu').innerHTML=menu.map(([id,n])=>`<a href="#${esc(id)}">${esc(n)}</a>`).join('');
+ waLinks();stampVitrin();
+};
+
+/* ===== VİTRİN FOTOĞRAFI =====
+   vitrin-temiz.jpg numarasız vitrin fotoğrafıdır; site üzerine ayar_telefon ve ayar_instagram'ı yazar. */
+let vitrinCache={};
+const stampVitrin=async()=>{
+ const imgs=[...document.querySelectorAll('img')].filter(i=>(i.dataset.base||i.getAttribute('src')||'').endsWith('vitrin-temiz.jpg'));
+ if(!imgs.length)return;
+ const tel=TEL_NOW||document.getElementById('telLink').textContent,ig=IG_NOW||document.getElementById('igLink').textContent;
+ const key=tel+'|'+ig;
+ try{
+  if(!vitrinCache[key]){
+   try{await Promise.all([document.fonts.load('600 42px "Cormorant Garamond"'),document.fonts.load('500 31px Figtree')])}catch(e){}
+   const base=new Image();base.src='vitrin-temiz.jpg';await base.decode();
+   const cv=document.createElement('canvas');cv.width=base.naturalWidth;cv.height=base.naturalHeight;
+   const x=cv.getContext('2d'),k=cv.width/1448;x.drawImage(base,0,0);x.fillStyle='#4d3319';x.textBaseline='alphabetic';
+   const put=(t,font,size,px,py,maxW)=>{let s=size;x.font=`${font.replace('{s}',s*k)}`;while(x.measureText(t).width>maxW*k&&s>14){s--;x.font=font.replace('{s}',s*k)}x.fillText(t,px*k,py*k)};
+   put(tel,'600 {s}px "Cormorant Garamond", Georgia, serif',44,515,853,200);
+   put(ig.replace(/^@/,''),'500 {s}px Figtree, system-ui, sans-serif',31,812,849,250);
+   vitrinCache[key]=cv.toDataURL('image/jpeg',.86);
+  }
+  imgs.forEach(i=>{if(!i.dataset.base)i.dataset.base=i.getAttribute('src');i.src=vitrinCache[key]});
+ }catch(e){}
+};
+
+(async()=>{
+ const m=await getCSV('Metinler','metinler.csv');if(m)applyMetin(m);
+ const b=await getCSV('Bölümler','bolumler.csv');if(b)applyBolum(b);
+ const g=await getCSV('Görseller','gorseller.csv');if(g)applyGorsel(g);
+ stampVitrin();
+})();
+}
+</script>
+</body>
+</html>

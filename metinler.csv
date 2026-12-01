@@ -1,0 +1,75 @@
+﻿Anahtar,Metin,Nerede
+ayar_whatsapp,0554 212 11 11,AYAR · WhatsApp numarası (tüm WhatsApp butonları buna gider)
+ayar_whatsapp_selam,"Merhaba,",AYAR · WhatsApp mesajlarının başındaki selam
+ayar_telefon,0554 212 11 11,"AYAR · Sitede yazan telefon ve ""ara"" bağlantısı. Yazılarda {telefon} yazan yerlere de bu gelir"
+ayar_instagram,ozgekaplan.pilates,AYAR · Instagram kullanıcı adı
+ayar_harita_adres,Kavakpınar Mah. Gülyalı Cd. No:1/B Pendik İstanbul,"AYAR · ""Haritada aç"" bağlantısının arayacağı adres"
+ayar_renk_vurgu,#e8661c,AYAR · Turuncu butonların rengi (boş bırakılırsa varsayılan)
+ayar_renk_altin,,"AYAR · Altın çizgi ve yazı rengi (örn. #b8893a, boş = varsayılan)"
+ayar_renk_koyu,,"AYAR · Koyu bölüm ve alt kısım rengi (örn. #241a11, boş = varsayılan)"
+ayar_renk_zemin,,"AYAR · Sayfa zemin rengi (örn. #faf6ef, boş = varsayılan)"
+google_aciklama,"İstanbul Pendik Kavakpınar'da kadınlara özel reformer ve mat pilates, fitness, zumba ve crunch dersleri. Ücretsiz deneme dersi için WhatsApp'tan yazın.",Google arama sonucunda görünen açıklama
+menu_buton,Deneme dersi,Üst menü
+giris_etiket,"Sadece kadınlara özel · Pendik, İstanbul",Açılış bölümü (slaytın altı)
+giris_baslik,Kendine ayırdığın *en iyi* bir saat.,Açılış bölümü (slaytın altı)
+giris_yazi,"Pendik Kavakpınar'da reformer ve mat pilates, fitness, zumba ve crunch dersleri. Küçük gruplar, kadın eğitmen, rahat bir ortam.",Açılış bölümü (slaytın altı)
+giris_buton1,WhatsApp'tan deneme dersi al,Açılış bölümü (slaytın altı)
+giris_buton2,Dersleri gör,Açılış bölümü (slaytın altı)
+dersler_baslik,Dersler,Dersler başlığı
+dersler_yazi,Her seviyeye uygun; ilk kez başlayanlar için eğitmen eşliğinde tanışma dersi.,Dersler başlığı
+ders1_ad,Reformer Pilates,Ders kartı
+ders1_aciklama,"Aletle çalışılan, duruşu düzelten, kası sıkılaştıran pilates. Birebir, düet ya da küçük grup.",Ders kartı
+ders1_seviye,Her seviye,Ders kartı
+ders2_ad,Mat Pilates,Ders kartı
+ders2_aciklama,"Kendi vücut ağırlığınla, minder üzerinde; karın, bel ve esneklik odaklı.",Ders kartı
+ders2_seviye,Başlangıç ve orta,Ders kartı
+ders3_ad,Fitness,Ders kartı
+ders3_aciklama,"Güç ve kondisyon: ağırlık, direnç bandı ve fonksiyonel hareketler.",Ders kartı
+ders3_seviye,Her seviye,Ders kartı
+ders4_ad,Zumba,Ders kartı
+ders4_aciklama,Müzik eşliğinde dans tadında kardiyo. Hem eğlenceli hem yağ yakıcı.,Ders kartı
+ders4_seviye,Herkes için,Ders kartı
+ders5_ad,Crunch,Ders kartı
+ders5_aciklama,Karın ve core bölgesine odaklanan kısa ve yoğun dersler.,Ders kartı
+ders5_seviye,Orta seviye,Ders kartı
+studyo_baslik,Stüdyomuz,Stüdyomuz bölümü
+studyo_yazi,"Ferah, aydınlık ve tertemiz. Gelmeden önce bir göz at.",Stüdyomuz bölümü
+neden_baslik,Neden *Özge Kaplan* Pilates?,Neden Özge Kaplan Pilates (koyu bölüm)
+neden_yazi,Spor salonu kalabalığı yok. Sana göre ayarlanan dersler ve seni tanıyan bir eğitmen var.,Neden Özge Kaplan Pilates (koyu bölüm)
+neden1_baslik,Sadece kadınlara özel,Neden Özge Kaplan Pilates (koyu bölüm)
+neden1_yazi,"Rahat hareket edebileceğin, sadece kadınlardan oluşan bir stüdyo.",Neden Özge Kaplan Pilates (koyu bölüm)
+neden2_baslik,Küçük gruplar,Neden Özge Kaplan Pilates (koyu bölüm)
+neden2_yazi,Eğitmen herkesin duruşunu ve nefesini tek tek takip eder.,Neden Özge Kaplan Pilates (koyu bölüm)
+neden3_baslik,Her seviyeye uygun,Neden Özge Kaplan Pilates (koyu bölüm)
+neden3_yazi,Hiç pilates yapmamış olsan da ilk dersten itibaren uyum sağlarsın.,Neden Özge Kaplan Pilates (koyu bölüm)
+neden4_baslik,"Mahallede, yakında",Neden Özge Kaplan Pilates (koyu bölüm)
+neden4_yazi,"Pendik Kavakpınar'da, Gülyalı Caddesi üzerinde; işten ya da evden kolayca ulaş.",Neden Özge Kaplan Pilates (koyu bölüm)
+program_baslik,Haftalık program,Haftalık program
+program_yazi,"Önce dersini, sonra gününü seç. Pazartesi–Cumartesi 10:00–22:00 arası her saat başı ders var; müsait saate WhatsApp'tan yerini ayırt.",Haftalık program
+program_not,Pazar günleri stüdyo kapalıdır. Yerini ayırtmadan önce WhatsApp'tan teyit alman yeterli.,Haftalık program
+program_serbest_yazi,"Randevu gerekmez. Aşağıdaki saatler arasında istediğin zaman gel, antrenmanını yap.","Haftalık program · saatsiz (serbest) dersler, ör. Fitness"
+program_serbest_buton,Fitness için bilgi al,Haftalık program · serbest ders butonu
+paketler_baslik,Paketler,Paketler başlığı
+paketler_yazi,Güncel fiyatlar ve kampanyalar için WhatsApp'tan yazman yeterli.,Paketler başlığı
+paket1_ad,Grup Reformer,Paket kartı
+paket1_maddeler,"Küçük grup, aletli ders | Haftada 2 veya 3 gün | Aylık paket",Paket kartı
+paket1_buton,Fiyat sor,Paket kartı
+paket2_rozet,Sana özel,Paket kartı
+paket2_ad,Birebir / Düet Reformer,Paket kartı
+paket2_maddeler,Sadece sana özel program | Tek kişi veya arkadaşınla iki kişi | Esnek saatler,Paket kartı
+paket2_buton,Fiyat sor,Paket kartı
+paket3_ad,"Mat, Fitness ve Zumba",Paket kartı
+paket3_maddeler,"Mat pilates, fitness, zumba, crunch | Grup dersleri | Aylık paket",Paket kartı
+paket3_buton,Fiyat sor,Paket kartı
+deneme_baslik,"Deneme dersine gel, stüdyoyu tanı.",Deneme dersi bölümü
+deneme_yazi,"Formu doldur. Mesajın hazır olarak WhatsApp'ta açılır, sen sadece gönder'e basarsın. Sana uygun saati birlikte ayarlarız.",Deneme dersi bölümü
+deneme_buton,WhatsApp'ta gönder,Deneme dersi bölümü
+deneme_not,WhatsApp yoksa ara: {telefon},Deneme dersi bölümü
+iletisim_baslik,Bizi kolayca bulursun,İletişim bölümü
+iletisim_adres_baslik,Adres,İletişim bölümü
+iletisim_adres,"Kavakpınar Mah. Gülyalı Cd. No:1/B
+Pendik / İstanbul",İletişim bölümü
+iletisim_telefon_baslik,Telefon ve WhatsApp,İletişim bölümü
+iletisim_instagram_baslik,Instagram,İletişim bölümü
+alt_adres,"Kavakpınar Mah. Gülyalı Cd. No:1/B, Pendik / İstanbul · {telefon}",Sayfanın en altı
+alt_telif,"© Özge Kaplan Pilates Stüdyosu · Pendik, İstanbul",Sayfanın en altı
