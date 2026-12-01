@@ -176,6 +176,27 @@ form .btn{background:var(--wa);color:#fff}
 footer{background:var(--esp);color:var(--espSoft);padding:30px max(5vw,18px);font-size:14px;border-top:2px solid var(--goldA)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
 footer .logo b{font-size:18px}
+/* assistant */
+.asb{position:fixed;right:22px;bottom:92px;z-index:31;width:52px;height:52px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;background:linear-gradient(135deg,var(--goldC),var(--goldB));color:#fff;box-shadow:0 8px 22px rgba(70,45,10,.35)}
+.asb svg{width:26px;height:26px}
+.asb .tip{position:absolute;right:62px;white-space:nowrap;background:var(--esp);color:var(--goldC);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;pointer-events:none}
+.asp{position:fixed;right:12px;bottom:92px;z-index:40;width:min(380px,calc(100vw - 24px));height:min(560px,calc(100dvh - 120px));background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 24px 60px -18px rgba(30,20,8,.55);display:flex;flex-direction:column;overflow:hidden}
+.asp header{position:static;display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--esp);color:var(--espInk);border:0;backdrop-filter:none}
+.asp header img{width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 1.5px var(--goldA)}
+.asp header b{display:block;font-size:15px}.asp header small{color:var(--espSoft);font-size:12.5px}
+.asp header button{margin-left:auto;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:none;color:#fff;font-size:22px;cursor:pointer;line-height:1}
+.asm{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:86%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.5}
+.msg.bot{background:var(--beige);border-bottom-left-radius:4px;align-self:flex-start}
+.msg.me{background:var(--accent);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.msg .btn{min-height:40px;padding:0 16px;font-size:14px;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{border:1px solid var(--goldA);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;text-align:left}
+.asf{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+.asf input{min-height:44px;font-size:16px}
+.asf button{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:#fff;cursor:pointer;display:grid;place-items:center}
+.asf svg{width:20px;height:20px}
+@media(max-width:520px){.asb .tip{display:none}}
 .fab{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .fab svg{width:32px;height:32px}
 @media(prefers-reduced-motion:no-preference){.photo img{animation:in 1.1s ease-out both}@keyframes in{from{opacity:0;transform:scale(1.03)}}}
@@ -299,6 +320,14 @@ footer .logo b{font-size:18px}
 
 <footer><div class="wrap"><a class="logo" href="#top"><img src="logo.png" width="48" height="48" alt=""><span><b class="goldtxt">ÖZGE KAPLAN</b><small>PİLATES STÜDYOSU</small></span></a><span data-k="alt_adres">Kavakpınar Mah. Gülyalı Cd. No:1/B, Pendik / İstanbul · 0554 212 11 11</span><span data-k="alt_telif">© Özge Kaplan Pilates Stüdyosu · Pendik, İstanbul</span></div></footer>
 
+<button class="asb" id="asb" type="button" aria-label="Asistana soru sor" aria-expanded="false" hidden><span class="tip" data-k="asistan_buton">Soru sor</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg></button>
+<section class="asp" id="asp" role="dialog" aria-label="Stüdyo asistanı" hidden>
+  <header><img src="logo.png" alt=""><div><b data-k="asistan_baslik">Stüdyo Asistanı</b><small data-k="asistan_alt">Sık sorulan sorular · 7/24</small></div><button type="button" id="asx" aria-label="Kapat">×</button></header>
+  <div class="asm" id="asm" aria-live="polite"></div>
+  <form class="asf" id="asf"><input id="asi" placeholder="Sorunu yaz…" autocomplete="off" aria-label="Sorunu yaz"><button type="submit" aria-label="Gönder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></form>
+  <div hidden><span data-k="asistan_karsilama">Merhaba! Ben Özge Kaplan Pilates'in asistanıyım. Dersler, saatler, adres ya da deneme dersi hakkında sorabilirsin. Aşağıdaki sorulardan birini de seçebilirsin.</span>
+  <span data-k="asistan_bulunamadi">Bu sorunun cevabını bilmiyorum ama ekibimiz hemen yardımcı olur. WhatsApp'tan yazabilirsin.</span></div>
+</section>
 <a class="fab wa" href="https://wa.me/905542121111" aria-label="WhatsApp'tan yaz">
   <svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4Z"/></svg>
 </a>
@@ -526,6 +555,7 @@ const applyMetin=txt=>{
  const rows=parseCSV(txt.replace(/^﻿/,''));if(rows.length<2)return;
  const T={};rows.slice(1).forEach(r=>{const k=(r[0]||'').trim();if(k)T[k]=r[1]??''});
  const A=k=>String(T['ayar_'+k]??'').trim();
+ TX_ASISTAN=A('asistan');
  /* --- AYARLAR --- */
  let tel=A('telefon');
  let wa=A('whatsapp').replace(/\D/g,'');
@@ -559,13 +589,65 @@ const applyMetin=txt=>{
  document.getElementById('fc').innerHTML=ds.map(n=>`<option>${esc(n)}</option>`).join('')+'<option>Henüz karar vermedim</option>';
  upd();
 };
+
+/* ===== ASİSTAN =====
+   Sorular ve cevaplar Google E-Tablo'nun "Asistan" sekmesinden (yoksa asistan.csv) okunur.
+   Sütunlar: Soru, Anahtar kelimeler (virgülle), Cevap, Hızlı (evet = açılışta düğme olarak göster) */
+let QA=[];
+const norm=v=>low(v).replace(/[çğıöşü]/g,c=>({ç:'c',ğ:'g',ı:'i',ö:'o',ş:'s',ü:'u'}[c])).replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
+const STOP=new Set('ve ile mi mu mı mü ne bir bu da de icin nasil var yok ben biz siz sen o ki ya veya gibi kadar cok en daha olan olarak'.split(' '));
+const toks=v=>norm(v).split(' ').filter(w=>w.length>2&&!STOP.has(w));
+const stemEq=(a,b)=>{const n=Math.min(a.length,b.length,5);return n>=3&&a.slice(0,n)===b.slice(0,n)};
+const findQA=q=>{
+ const nq=' '+norm(q)+' ',tq=toks(q);let best=null,bs=0;
+ QA.forEach(x=>{let sc=0;
+  x.k.forEach(k=>{if(k&&nq.includes(' '+k)){sc+=3}else if(k&&!k.includes(' ')&&tq.some(t=>stemEq(t,k)))sc+=2});
+  toks(x.q).forEach(w=>{if(tq.some(t=>stemEq(t,w)))sc+=1});
+  if(sc>bs){bs=sc;best=x}});
+ return bs>=2?best:null;
+};
+const asb=document.getElementById('asb'),asp=document.getElementById('asp'),asm=document.getElementById('asm');
+const txtK=k=>(document.querySelector(`[data-k="${k}"]`)||{}).textContent||'';
+const say=(html,who)=>{const d=document.createElement('div');d.className='msg '+who;d.innerHTML=html;asm.appendChild(d);asm.scrollTop=asm.scrollHeight;return d};
+const waBtn=msg=>`<br><a class="btn btn-a wa" data-msg="${esc(msg)}">WhatsApp'tan yaz</a>`;
+let started=false;
+const startChat=()=>{
+ if(started)return;started=true;
+ say(esc(txtK('asistan_karsilama')),'bot');
+ const quick=QA.filter(x=>x.hizli).slice(0,6);
+ if(quick.length){const c=say(`<div class="chips">${quick.map((x,i)=>`<button type="button" data-i="${QA.indexOf(x)}">${esc(x.q)}</button>`).join('')}</div>`,'bot');c.style.background='none';c.style.padding='0'}
+};
+const answer=q=>{
+ say(esc(q),'me');
+ const x=findQA(q);
+ setTimeout(()=>{
+  if(x)say(rich(fillNow(x.a))+(x.wa?waBtn(x.q):''),'bot');
+  else say(esc(txtK('asistan_bulunamadi'))+waBtn('şunu sormak istiyorum: '+q),'bot');
+  waLinks();
+ },350);
+};
+const openChat=v=>{asp.hidden=!v;asb.setAttribute('aria-expanded',v);if(v){startChat();setTimeout(()=>document.getElementById('asi').focus(),50)}};
+asb.addEventListener('click',()=>openChat(asp.hidden));
+document.getElementById('asx').addEventListener('click',()=>openChat(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!asp.hidden)openChat(false)});
+asm.addEventListener('click',e=>{const b=e.target.closest('.chips button');if(b){const x=QA[+b.dataset.i];if(x)answer(x.q)}});
+document.getElementById('asf').addEventListener('submit',e=>{e.preventDefault();const i=document.getElementById('asi');const q=i.value.trim();if(!q)return;i.value='';answer(q)});
+const applyQA=txt=>{
+ const rows=parseCSV(txt.replace(/^﻿/,'')).filter(r=>r.some(c=>c.trim()));if(rows.length<2)return;
+ const h=rows[0].map(low),ix=k=>h.findIndex(x=>x.startsWith(k));
+ const c={q:ix('soru'),k:ix('anahtar'),a:ix('cevap'),h:ix('hızlı')>=0?ix('hızlı'):ix('hizli'),w:ix('whatsapp')};
+ if(c.q<0||c.a<0)return;
+ QA=rows.slice(1).map(r=>({q:(r[c.q]||'').trim(),a:(r[c.a]||'').trim(),k:c.k>=0?String(r[c.k]||'').split(',').map(norm).filter(Boolean):[],hizli:c.h>=0&&/^(evet|e|1|x)$/i.test(String(r[c.h]||'').trim()),wa:c.w>=0&&/^(evet|e|1|x)$/i.test(String(r[c.w]||'').trim())})).filter(x=>x.q&&x.a);
+ asb.hidden=!QA.length;
+};
+
 /* ===== BÖLÜMLER =====
    bolumler.csv: sayfadaki bölümlerin sırası, gösterilip gizlenmesi, menü adları ve yeni bölümler.
    Sütunlar: Bölüm, Göster, Menüde, Tür, Zemin, Başlık, Yazı, Görsel, Buton yazısı, Buton bağlantısı
    Hazır bölümler: giris, dersler, studyo, neden, program, paketler, deneme, iletisim
    Yeni bölüm türleri: yazi · gorsel · kartlar   Zemin: acik · bej · koyu
    Buton bağlantısı: whatsapp · #program gibi bir bölüm · https://... adres */
-let TEL_NOW='',IG_NOW='';
+let TEL_NOW='',IG_NOW='',TX_ASISTAN='';
 const fillNow=v=>String(v).replace(/\{telefon\}/g,TEL_NOW).replace(/\{instagram\}/g,IG_NOW);
 const STAR='<div class="rule" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M7 0l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="currentColor"/></svg></div>';
 const BUILTIN=['giris','dersler','studyo','neden','program','paketler','deneme','iletisim'];
@@ -643,6 +725,8 @@ const stampVitrin=async()=>{
  const b=await getCSV('Bölümler','bolumler.csv');if(b)applyBolum(b);
  const g=await getCSV('Görseller','gorseller.csv');if(g)applyGorsel(g);
  stampVitrin();
+ const q=await getCSV('Asistan','asistan.csv');if(q)applyQA(q);
+ if(low(TX_ASISTAN)==='hayır'||low(TX_ASISTAN)==='hayir')asb.hidden=true;
 })();
 }
 </script>
